@@ -17,7 +17,7 @@ Escucha tus listas de YouTube o YouTube Music en una emisora personalizada del m
 1. Usa un port de Windows compatible con VISE y con la versión **1.0.2.1** de GTA VI. Instala [VISE](https://github.com/letilav0/VISE/releases) en el port si hace falta. Probado con Larp 1.2.1 y VISE 0.3.2.
 2. Cierra el juego y extrae el ZIP. Copia la carpeta `plugins` junto al ejecutable del port. En Larp, cópiala en `Larp/bin/`, junto a `larp.exe`. Si ya usas GTA6 Custom Radio, haz una copia del plugin y de su configuración antes de combinar las carpetas.
 3. Abre `plugins/gta6-custom-radio/youtube.txt` en esa misma carpeta. En YouTube o YouTube Music, abre la **página de la lista de reproducción** y copia la dirección completa. Usa el enlace con **`/playlist?list=`**. Al abrir una canción de la lista, YouTube suele mostrar un enlace **`/watch?v=`** que corresponde al vídeo individual.
-4. Añade una línea por lista con el formato `Nombre=URL`. El nombre aparece en el panel de la radio. Sustituye el nombre y el ID del ejemplo por los de tu lista.
+4. Añade una línea por lista con el formato `Nombre=URL`. El nombre aparece en el panel de la radio. Sustituye el nombre y el enlace completo por los de tu lista. La emisora se activa cuando añades un enlace de lista.
 
 ```text
 Viaje Nocturno=https://www.youtube.com/playlist?list=TU_ID_DE_LISTA

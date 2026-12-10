@@ -1,5 +1,5 @@
 # YT Playlist Radio
-# Add one playlist per line as Name=URL. Replace both the name and the playlist ID.
-# Copy the playlist page link, with /playlist?list=, rather than a video's /watch?v= link.
-# My Playlist=https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID
-# Another Playlist=https://music.youtube.com/playlist?list=YOUR_OTHER_PLAYLIST_ID
+# Replace the example names and paste your full playlist page URLs after the equals signs.
+# Use /playlist?list= links. Put one playlist per line.
+My Playlist=https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID
+Another Playlist=https://music.youtube.com/playlist?list=YOUR_OTHER_PLAYLIST_ID

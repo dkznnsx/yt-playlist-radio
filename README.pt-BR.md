@@ -17,7 +17,7 @@ Ouça suas playlists do YouTube ou YouTube Music numa estação personalizada do
 1. Use um port Windows compatível com VISE e com a versão **1.0.2.1** do GTA VI. Instale o [VISE](https://github.com/letilav0/VISE/releases) no port se precisar. Testado no Larp 1.2.1 com VISE 0.3.2.
 2. Feche o jogo e extraia o ZIP. Copie a pasta `plugins` para junto do executável do port. No Larp, copie para `Larp/bin/`, ao lado do `larp.exe`. Se você já usa o GTA6 Custom Radio, guarde uma cópia do plugin e das configurações antes de mesclar.
 3. Abra `plugins/gta6-custom-radio/youtube.txt` nessa mesma pasta. No YouTube ou YouTube Music, abra a **página da playlist** e copie o endereço completo. Use o link com **`/playlist?list=`**. Ao clicar numa faixa da playlist, o YouTube costuma mostrar o endereço **`/watch?v=`** do vídeo individual.
-4. Adicione uma linha por playlist no formato `Nome=URL`. O nome aparece no HUD da rádio. Troque o nome e o ID do exemplo pelos da sua playlist.
+4. Adicione uma linha por playlist no formato `Nome=URL`. O nome aparece no HUD da rádio. Troque o nome e o link inteiro pelos da sua playlist. A estação fica inativa até você adicionar um link de playlist.
 
 ```text
 Viagem Noturna=https://www.youtube.com/playlist?list=SEU_ID_DA_PLAYLIST
